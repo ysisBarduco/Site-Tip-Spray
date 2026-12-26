@@ -3,16 +3,90 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tip-Spray</title>
-    <link rel="stylesheet" href="style.css">
+    <title>TIP-Spray</title>
+    <link rel="stylesheet" href="output.css">
+    <script src="https://kit.fontawesome.com/8f72c16a29.js" crossorigin="anonymous"></script>
 </head>
-<body>
+<body class="flex flex-col min-h-screen">
     <header>
-        <img src="imagens/logo_tipspray.png" alt="Logo Tip-Spray" class="logo">
+        <img src="imagens/logo_tipspray.png" alt="Logo TIP-Spray" class="logo">
         <nav>
+            <a href="" class="header-nav">
+                <span>Solução</span>
+            </a>
+            <a href="" class="header-nav">
+                <span>Conquistas</span>
+            </a>
+            <a href="" class="header-nav">
+                <span>Desenvolvimento</span>
+            </a>
+            <a href="" class="header-nav">
+                <span>Especialistas</span>
+            </a>
             <button class="header-nav">Contate-nos</button>
         </nav>
-        
     </header>
+
+    <section class="principal">
+
+    </section>
+
+    <section class="solucao flex flex-col md:flex-row items-center justify-center gap-6 w-full max-w-5xl mx-auto px-[clamp(12px,4vw,40px)] py-12">
+        <div class="flex flex-col flex-1 max-w-lg gap-4 text-left">
+            <div class="solucao-main pb-6">
+                <h2 class="text-2xl font-bold">A vazão de cada ponta, em tempo real</h2>
+                <p>O monitor da barra mostra só a média e esconde a ponta com falha. A TIP-Spray acompanha cada bico sem parar a máquina e pode ser instalada na frota que já está no campo.</p>
+            </div>
+
+            <div class="solucao-topic border-t border-[#0a5222] pt-3">
+                <h3 class="text-lg font-bold text-[#0a5222]">Sensores individuais</h3>
+                <p>Um sensor em cada bico coleta os dados de vazão durante a aplicação.</p>
+            </div>
+            <div class="solucao-topic border-t border-[#0a5222] pt-3">
+                <h3 class="text-lg font-bold text-[#0a5222]">Processamento inteligente</h3>
+                <p>A central TIP-Spray calcula a vazão de cada ponta e compara com o padrão de uma ponta nova</p>
+            </div>
+            <div class="solucao-topic border-t border-[#0a5222] pt-3">
+                <h3 class="text-lg font-bold text-[#0a5222]">Alerta imediato</h3>
+                <p>O operador acompanha cada bico na tela e, se uma ponta entupir ou desgastar, recebe na hora um alerta sonoro e visual.</p>
+            </div>
+            <div class="solucao-topic border-t border-[#0a5222] pt-3">
+                <h3 class="text-lg font-bold text-[#0a5222]">Histórico e relatórios</h3>
+                <p>histórico por talhão, relatórios e aviso de troca de pontas.</p>
+            </div>
+        </div>
+        <img src="imagens/solucao_tip_spray.png" alt="Sistema TIP-Spray" class="solucao-image w-full md:w-[45%] max-w-lg h-auto rounded-xl object-contain shrink-0">
+    </section>
+
+    <section class="conquistas">
+        <h2>O que já conquistamos</h2>
+    </section>
+
+    <section class="desenvolvimento">
+        <h2>Próximos passos</h2>
+    </section>
+
+    <section class="opiniao">
+
+    </section>
+
+    <footer class="bg-[#0a5222] text-white w-full min-h-[100px] py-[10px] px-[clamp(12px,4vw,40px)] mt-auto flex flex-wrap justify-between items-center gap-4">
+        <img src="imagens/logo_tipspray.png" alt="Logo Tip-Spray" class="logo">
+        <div class="flex flex-col gap-2">
+            <a href="" class="nav-contact flex items-center gap-2 hover:text-[#5cc27a] transition-colors">
+                <i class="fa-solid fa-phone"></i>
+                <span>+55 (43) 98431-3164</span>
+            </a>
+            <a href="" class="nav-contact flex items-center gap-2 hover:text-[#5cc27a] transition-colors">
+                <i class="fa-regular fa-envelope"></i>
+                <span>tip.spray.startup@gmail.com</span>
+            </a>
+            <a href="https://www.instagram.com/tip.spray" class="nav-contact flex items-center gap-2 hover:text-[#5cc27a] transition-colors">
+                <i class="fa-brands fa-instagram"></i>
+                <span>@tip.spray</span>
+            </a>
+        </div>
+        
+    </footer>
 </body>
 </html>
