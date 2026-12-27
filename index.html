@@ -20,9 +20,6 @@
             <a href="" class="header-nav">
                 <span>Desenvolvimento</span>
             </a>
-            <a href="" class="header-nav">
-                <span>Especialistas</span>
-            </a>
             <button class="header-nav">Contate-nos</button>
         </nav>
     </header>
@@ -58,19 +55,82 @@
         <img src="imagens/solucao_tip_spray.png" alt="Sistema TIP-Spray" class="solucao-image w-full md:w-[45%] max-w-lg h-auto rounded-xl object-contain shrink-0">
     </section>
 
-    <section class="conquistas">
-        <h2>O que já conquistamos</h2>
+    <section class="conquistas bg-[#1c1a1a] flex flex-col items-center gap-10 px-[clamp(12px,4vw,40px)] py-12 text-white">
+        <h2 class="text-2xl font-bold text-center">O que já conquistamos</h2>
+
+        <div class="conquistas-timeline relative w-full max-w-4xl mx-auto">
+            <!-- Caminho curvado central (desktop) -->
+            <div id="conquistas-track" class="hidden md:block pointer-events-none absolute inset-y-0 left-1/2 -translate-x-1/2 w-24">
+                <svg id="conquistas-svg" class="w-full h-full overflow-visible">
+                    <path id="conquistas-path-bg" fill="none" stroke="#5cc27a" stroke-opacity="0.2" stroke-width="2" stroke-linecap="round" />
+                    <path id="conquistas-path" fill="none" stroke="#5cc27a" stroke-width="2.5" stroke-linecap="round" />
+                </svg>
+                <span data-step="0.125" class="conquista-dot absolute w-3 h-3 rounded-full -translate-x-1/2 -translate-y-1/2 bg-[#1c1a1a] border-2 border-[#5cc27a]/40 transition-all duration-300" style="left: 22%; top: 12.5%;"></span>
+                <span data-step="0.375" class="conquista-dot absolute w-3 h-3 rounded-full -translate-x-1/2 -translate-y-1/2 bg-[#1c1a1a] border-2 border-[#5cc27a]/40 transition-all duration-300" style="left: 78%; top: 37.5%;"></span>
+                <span data-step="0.625" class="conquista-dot absolute w-3 h-3 rounded-full -translate-x-1/2 -translate-y-1/2 bg-[#1c1a1a] border-2 border-[#5cc27a]/40 transition-all duration-300" style="left: 22%; top: 62.5%;"></span>
+                <span data-step="0.875" class="conquista-dot absolute w-3 h-3 rounded-full -translate-x-1/2 -translate-y-1/2 bg-[#1c1a1a] border-2 border-[#5cc27a]/40 transition-all duration-300" style="left: 78%; top: 87.5%;"></span>
+            </div>
+
+            <!-- Cards divididos entre esquerda e direita -->
+            <div class="grid grid-cols-1 md:grid-cols-2 md:auto-rows-fr gap-y-6 md:gap-y-8 md:gap-x-28 border-l-2 border-[#5cc27a]/40 md:border-l-0 pl-5 md:pl-0">
+                <div class="md:col-start-1 md:row-start-1 flex items-center md:justify-end">
+                    <div class="conquista-card w-full md:max-w-sm bg-[#f6f3ef] text-[#1c1a1a] rounded-xl p-5 shadow-md md:text-right">
+                        <p><span class="font-bold text-[#0a5222]">1º lugar</span> Startup GARAGE UFPR 2026</p>
+                    </div>
+                </div>
+                <div class="md:col-start-2 md:row-start-2 flex items-center md:justify-start">
+                    <div class="conquista-card w-full md:max-w-sm bg-[#f6f3ef] text-[#1c1a1a] rounded-xl p-5 shadow-md md:text-left">
+                        <p><span class="font-bold text-[#0a5222]">4,54 de 5</span> Centelha PR, com nota máxima em Mercado e Impacto Socioambiental</p>
+                    </div>
+                </div>
+                <div class="md:col-start-1 md:row-start-3 flex items-center md:justify-end">
+                    <div class="conquista-card w-full md:max-w-sm bg-[#f6f3ef] text-[#1c1a1a] rounded-xl p-5 shadow-md md:text-right">
+                        <p><span class="font-bold text-[#0a5222]">Top 15%</span> Sebrae Supernova 2026</p>
+                    </div>
+                </div>
+                <div class="md:col-start-2 md:row-start-4 flex items-center md:justify-start">
+                    <div class="conquista-card w-full md:max-w-sm bg-[#f6f3ef] text-[#1c1a1a] rounded-xl p-5 shadow-md md:text-left">
+                        <p><span class="font-bold text-[#0a5222]">Mentorias</span> Sebrae PR (Órbita 180) e Highlanders</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="opiniao bg-[#1c1a1a] flex flex-col justify-center items-center gap-8 px-[clamp(12px,4vw,40px)] py-12">
+        <h2 class="text-2xl font-bold text-white text-center">A Opinião dos produtores consultados</h2>
+        <div class="cards grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-5xl mx-auto items-stretch">
+            <div class="produtor-card w-full h-full flex flex-col justify-between p-6 bg-[#f6f3ef] border-2 border-[#f6f3ef] rounded-xl transition-all duration-300 ease-in-out hover:-translate-y-2 hover:shadow-xl hover:drop-shadow-[#5cc27a]">
+                <div>
+                    <span aria-hidden="true" class="block text-5xl font-serif font-bold leading-none text-[#5cc27a] mb-2">“</span>
+                    <p class="text-[#1c1a1a] leading-relaxed">Se a tecnologia reduzir perdas, o investimento se paga rapidamente.”</p>
+                </div>
+                <p class="text-sm text-[#1c1a1a]/80 mt-5 pt-4 border-t border-[#1c1a1a]/15"><span class="font-bold text-[#0a5222]">Manoel de Oliveira</span>, produtor de feijão, Prudentópolis (PR)</p>
+            </div>
+            <div class="produtor-card w-full h-full flex flex-col justify-between p-6 bg-[#f6f3ef] border-2 border-[#f6f3ef] rounded-xl transition-all duration-300 ease-in-out hover:-translate-y-2 hover:shadow-xl hover:drop-shadow-[#5cc27a]">
+                <div>
+                    <span aria-hidden="true" class="block text-5xl font-serif font-bold leading-none text-[#5cc27a] mb-2">“</span>
+                    <p class="text-[#1c1a1a] leading-relaxed">Ter dados em tempo real facilitaria a tomada de decisão.”</p>
+                </div>
+                <p class="text-sm text-[#1c1a1a]/80 mt-5 pt-4 border-t border-[#1c1a1a]/15"><span class="font-bold text-[#0a5222]">Luiz Rafael</span>, produtor de soja, Ribeirão do Pinhal (PR)</p>
+            </div>
+            <div class="produtor-card w-full h-full flex flex-col justify-between p-6 bg-[#f6f3ef] border-2 border-[#f6f3ef] rounded-xl transition-all duration-300 ease-in-out hover:-translate-y-2 hover:shadow-xl hover:drop-shadow-[#5cc27a]">
+                <div>
+                    <span aria-hidden="true" class="block text-5xl font-serif font-bold leading-none text-[#5cc27a] mb-2">“</span>
+                    <p class="text-[#1c1a1a] leading-relaxed">Ajudaria muito no monitoramento da aplicação e na redução do desperdício de produto.”</p>
+                </div>
+                <p class="text-sm text-[#1c1a1a]/80 mt-5 pt-4 border-t border-[#1c1a1a]/15">
+                    <span class="font-bold text-[#0a5222]">Ester de Almeida</span>, produtora de milho, Pinhalão (PR)
+                </p>
+            </div>
+        </div>
     </section>
 
     <section class="desenvolvimento">
         <h2>Próximos passos</h2>
     </section>
 
-    <section class="opiniao">
-
-    </section>
-
-    <footer class="bg-[#0a5222] text-white w-full min-h-[100px] py-[10px] px-[clamp(12px,4vw,40px)] mt-auto flex flex-wrap justify-between items-center gap-4">
+    <footer class="bg-[#0a5222] text-white w-full min-h-25 py-2.5 px-[clamp(12px,4vw,40px)] mt-auto flex flex-wrap justify-between items-center gap-4">
         <img src="imagens/logo_tipspray.png" alt="Logo Tip-Spray" class="logo">
         <div class="flex flex-col gap-2">
             <a href="" class="nav-contact flex items-center gap-2 hover:text-[#5cc27a] transition-colors">
@@ -88,5 +148,7 @@
         </div>
         
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
